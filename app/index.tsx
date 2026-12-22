@@ -13,7 +13,7 @@ import type { SectionData } from "~/lib/schemas"
 import { groupTasksByDate } from "~/lib/utils"
 
 const formSchema = z.object({
-  fields: z.record(z.boolean()),
+  fields: z.record(z.string(), z.boolean()),
 })
 
 export default function Index() {
